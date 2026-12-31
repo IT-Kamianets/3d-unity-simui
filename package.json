@@ -1,0 +1,25 @@
+{
+  "name": "com.itkamianets.3d-unity-simui",
+  "version": "0.1.0",
+  "displayName": "Unity Simulator UI",
+  "description": "Screens for simulators of a business: cards and buttons with one look, a tablet and a phone with apps, the look of a program with its own colours and icons, texts that float over the world, and a pad that drags the overhead camera.",
+  "unity": "6000.7",
+  "dependencies": {
+    "com.itkamianets.3d-unity-core": "0.2.0",
+    "com.itkamianets.3d-unity-input": "0.2.0",
+    "com.itkamianets.3d-unity-language": "0.1.0",
+    "com.itkamianets.3d-unity-topdown-camera": "0.2.0",
+    "com.itkamianets.3d-unity-ui": "0.2.0",
+    "com.unity.ugui": "2.7.0"
+  },
+  "keywords": [
+    "ui",
+    "tablet",
+    "phone",
+    "simulator",
+    "engine"
+  ],
+  "author": {
+    "name": "IT Kamianets"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "ITKamianets.Engine.SimUi",
+  "rootNamespace": "ITKamianets.Engine.SimUi",
+  "references": [
+    "ITKamianets.Engine.Core",
+    "ITKamianets.Engine.Input",
+    "ITKamianets.Engine.Language",
+    "ITKamianets.Engine.TopDown",
+    "ITKamianets.Engine.UI",
+    "UnityEngine.UI"
+  ],
+  "includePlatforms": [],
+  "excludePlatforms": [],
+  "allowUnsafeCode": false,
+  "overrideReferences": false,
+  "precompiledReferences": [],
+  "autoReferenced": true,
+  "defineConstraints": [],
+  "versionDefines": [],
+  "noEngineReferences": false
+}
